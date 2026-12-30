@@ -1,0 +1,5 @@
+Basketball summary
+Total records: 8
+Total points: 140
+Minimum points: 8
+Maximum points: 30

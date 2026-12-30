@@ -1,0 +1,65 @@
+[
+    {
+        "name": "Alex",
+        "category": "league",
+        "status": "won",
+        "value": 25,
+        "code": "L-101"
+    },
+    {
+        "name": "John",
+        "category": "friendly",
+        "status": "lost",
+        "value": 12,
+        "code": "F-102"
+    },
+    {
+        "name": "Mike",
+        "category": "league",
+        "status": "won",
+        "value": 30,
+        "code": "L-103"
+    },
+    {
+        "name": "David",
+        "category": "friendly",
+        "status": "lost",
+        "value": 8,
+        "code": "F-104"
+    },
+    {
+        "name": "Alex",
+        "category": "friendly",
+        "status": "lost",
+        "value": 15,
+        "code": "F-105"
+    },
+    {
+        "name": "John",
+        "category": "league",
+        "status": "won",
+        "value": 22,
+        "code": "L-106"
+    },
+    {
+        "name": "Mike",
+        "category": "friendly",
+        "status": "won",
+        "value": 18,
+        "code": "F-107"
+    },
+    {
+        "name": "David",
+        "category": "league",
+        "status": "lost",
+        "value": 10,
+        "code": "L-108"
+    },
+    {
+        "name": "Kevin",
+        "category": "friendly",
+        "status": "won",
+        "value": 20,
+        "code": "F-110"
+    }
+]

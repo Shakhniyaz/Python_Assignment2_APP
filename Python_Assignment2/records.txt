@@ -1,0 +1,9 @@
+Alex;league;won;25;L-101
+John;friendly;lost;12;F-102
+Mike;league;won;30;L-103
+David;friendly;lost;8;F-104
+Alex;friendly;lost;15;F-105
+John;league;won;22;L-106
+Mike;friendly;won;18;F-107
+David;league;lost;10;L-108
+Tom;league;won;35;L-109
